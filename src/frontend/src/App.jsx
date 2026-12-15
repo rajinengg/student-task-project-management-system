@@ -39,7 +39,7 @@ function App() {
         <Dashboard />
       </div>
 
-      {!user && (
+      {/* {!user && (
         <div style={{
           position: "fixed",
           bottom: "22px",
@@ -53,7 +53,7 @@ function App() {
         }}>
           Demo mode – Sign in to preview the authentication flow.
         </div>
-      )}
+      )} */}
 
       {showAuth && (
         <AuthModal
